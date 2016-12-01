@@ -6,3 +6,6 @@
 - 06 - [Async](https://github.com/henrikfroehling/TraktApiSharp/wiki/06-Async)
 - 07 - [Exception Handling](https://github.com/henrikfroehling/TraktApiSharp/wiki/07-Exception-Handling)
 - 08 - [Null Handling](https://github.com/henrikfroehling/TraktApiSharp/wiki/08-Null-Handling)
+- 09 - [Modules](https://github.com/henrikfroehling/TraktApiSharp/wiki/09-Modules)
+- 10 - [Request Parameters](https://github.com/henrikfroehling/TraktApiSharp/wiki/10-Request-Parameters)
+- 11 - [Services](https://github.com/henrikfroehling/TraktApiSharp/wiki/11-Services)
