@@ -1,4 +1,4 @@
-Many methods in the modules accept extended info specifications, filters and / or collections with multiple object ids.
+Many methods in the [modules](https://github.com/henrikfroehling/TraktApiSharp/wiki/09-Modules) accept [extended info specifications](https://github.com/henrikfroehling/TraktApiSharp/wiki/10-Request-Parameters#extended-info), [filters](https://github.com/henrikfroehling/TraktApiSharp/wiki/10-Request-Parameters#filters) and / or collections with [multiple object ids](https://github.com/henrikfroehling/TraktApiSharp/wiki/10-Request-Parameters#multiple-ids).
 
 ***
 
