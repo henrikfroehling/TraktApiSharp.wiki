@@ -13,7 +13,7 @@ var client = new TraktClient
 };
 ```
 
-If you also want to authenticate your application users, the client secret of your [Trakt application](https://trakt.tv/oauth/applications) will also be needed additionally:
+If you also want to [authenticate](https://github.com/henrikfroehling/TraktApiSharp/wiki/05-Authentication) your application users, the client secret of your [Trakt application](https://trakt.tv/oauth/applications) will also be needed additionally:
 
 ```csharp
 var client = new TraktClient("Your Trakt Client Id", "Your Trakt Client Secret");
@@ -27,7 +27,7 @@ var client = new TraktClient
 };
 ```
 
-If you want to use requests, which do require OAuth authorization, you will also have to provide an OAuth access token. Read the Authentication section on how to get a new Trakt.tv OAuth authorization, including access token and the refresh token, or provide an existing access token:
+If you want to use requests, which do require OAuth authorization, you will also have to provide an OAuth access token. Read the [Authentication section](https://github.com/henrikfroehling/TraktApiSharp/wiki/05-Authentication) on how to get a new Trakt.tv OAuth authorization, including access token and the refresh token, or provide an existing access token:
 
 ```csharp
 var client = new TraktClient("Your Trakt Client Id", "Your Trakt Client Secret")
