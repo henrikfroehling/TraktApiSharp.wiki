@@ -32,4 +32,4 @@ var show = client.Shows.GetShowAsync("unknown-slug");
 could throw a **`TraktShowNotFoundException`**.
 Each **`Trakt[Object]NotFoundException`** has a property **`ObjectId`**, that tells you the id, which was not found.
 
-If no exception was thrown, you can consider, that the method call was successful. But you should always check the return value if it is not null.
+If no exception was thrown, you can consider, that the method call was successful. But you should always check the return value if it is [not null](https://github.com/henrikfroehling/TraktApiSharp/wiki/08-Null-Handling).
