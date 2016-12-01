@@ -5,3 +5,4 @@
 - 05 - [Authentication](https://github.com/henrikfroehling/TraktApiSharp/wiki/05-Authentication)
 - 06 - [Async](https://github.com/henrikfroehling/TraktApiSharp/wiki/06-Async)
 - 07 - [Exception Handling](https://github.com/henrikfroehling/TraktApiSharp/wiki/07-Exception-Handling)
+- 08 - [Null Handling](https://github.com/henrikfroehling/TraktApiSharp/wiki/08-Null-Handling)
