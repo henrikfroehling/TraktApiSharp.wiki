@@ -1,1 +1,0 @@
-Please visit the [TraktApiSharp Guide](https://traktapisharp.net/guide).
