@@ -1,4 +1,4 @@
-The Trakt API might not return all data, especially not when you are using the extended info.
+The Trakt API might not return all data, especially not when you are using the [extended info](https://github.com/henrikfroehling/TraktApiSharp/wiki/10-Request-Parameters#extended-info).
 Therefore, you should check object properties, if they are null or not.
 
 ```csharp
