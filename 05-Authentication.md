@@ -73,6 +73,8 @@ TraktAuthorization authorization = await client.OAuth.GetAuthorizationAsync();
 
 **_Note: A `TraktAuthenticationOAuthException` will be thrown if the code provided by your users is invalid._**
 
+[Here](https://github.com/henrikfroehling/TraktApiSharp/blob/master/Examples/Authentication/TraktOAuthAuthenticationExample/OAuthAuthentication.cs) is an example of how to authenticate a user with OAuth Authentication.
+
 ***
 
 ### Device Authentication
