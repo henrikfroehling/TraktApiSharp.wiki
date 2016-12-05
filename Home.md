@@ -1,20 +1,20 @@
-- [Installation](https://github.com/henrikfroehling/TraktApiSharp/wiki/01-Installation)
+- **[Installation](https://github.com/henrikfroehling/TraktApiSharp/wiki/01-Installation)**
  - [NuGet](https://github.com/henrikfroehling/TraktApiSharp/wiki/01-Installation#nuget)
  - [DLL Binaries](https://github.com/henrikfroehling/TraktApiSharp/wiki/01-Installation#dll-binaries)
  - [Build from Source](https://github.com/henrikfroehling/TraktApiSharp/wiki/01-Installation#build-from-source)
-- [Namespaces](https://github.com/henrikfroehling/TraktApiSharp/wiki/02-Namespaces)
-- [Basic Setup](https://github.com/henrikfroehling/TraktApiSharp/wiki/03-Basic-Setup)
-- [Configuration](https://github.com/henrikfroehling/TraktApiSharp/wiki/04-Configuration)
-- [Authentication](https://github.com/henrikfroehling/TraktApiSharp/wiki/05-Authentication)
+- **[Namespaces](https://github.com/henrikfroehling/TraktApiSharp/wiki/02-Namespaces)**
+- **[Basic Setup](https://github.com/henrikfroehling/TraktApiSharp/wiki/03-Basic-Setup)**
+- **[Configuration](https://github.com/henrikfroehling/TraktApiSharp/wiki/04-Configuration)**
+- **[Authentication](https://github.com/henrikfroehling/TraktApiSharp/wiki/05-Authentication)**
  - [Authorization](https://github.com/henrikfroehling/TraktApiSharp/wiki/05-Authentication#authorization)
  - [OAuth Authentication](https://github.com/henrikfroehling/TraktApiSharp/wiki/05-Authentication#oauth-authentication)
  - [Device Authentication](https://github.com/henrikfroehling/TraktApiSharp/wiki/05-Authentication#device-authentication)
  - [Refresh Authentication](https://github.com/henrikfroehling/TraktApiSharp/wiki/05-Authentication#refresh-authentication)
  - [Revoke Authentication](https://github.com/henrikfroehling/TraktApiSharp/wiki/05-Authentication#revoke-authentication)
-- [Async](https://github.com/henrikfroehling/TraktApiSharp/wiki/06-Async)
-- [Exception Handling](https://github.com/henrikfroehling/TraktApiSharp/wiki/07-Exception-Handling)
-- [Null Handling](https://github.com/henrikfroehling/TraktApiSharp/wiki/08-Null-Handling)
-- [Modules](https://github.com/henrikfroehling/TraktApiSharp/wiki/09-Modules)
+- **[Async](https://github.com/henrikfroehling/TraktApiSharp/wiki/06-Async)**
+- **[Exception Handling](https://github.com/henrikfroehling/TraktApiSharp/wiki/07-Exception-Handling)**
+- **[Null Handling](https://github.com/henrikfroehling/TraktApiSharp/wiki/08-Null-Handling)**
+- **[Modules](https://github.com/henrikfroehling/TraktApiSharp/wiki/09-Modules)**
  - [Authentication](https://github.com/henrikfroehling/TraktApiSharp/wiki/09-Modules#authentication)
  - [Authentication - OAuth](https://github.com/henrikfroehling/TraktApiSharp/wiki/09-Modules#authentication---oauth)
  - [Authentication - Devices](https://github.com/henrikfroehling/TraktApiSharp/wiki/09-Modules#authentication---devices)
@@ -32,10 +32,10 @@
  - [Episodes](https://github.com/henrikfroehling/TraktApiSharp/wiki/09-Modules#episodes)
  - [Sync](https://github.com/henrikfroehling/TraktApiSharp/wiki/09-Modules#sync)
  - [Users](https://github.com/henrikfroehling/TraktApiSharp/wiki/09-Modules#users)
-- [Request Parameters](https://github.com/henrikfroehling/TraktApiSharp/wiki/10-Request-Parameters)
+- **[Request Parameters](https://github.com/henrikfroehling/TraktApiSharp/wiki/10-Request-Parameters)**
  - [Extended Info](https://github.com/henrikfroehling/TraktApiSharp/wiki/10-Request-Parameters#extended-info)
  - [Filters](https://github.com/henrikfroehling/TraktApiSharp/wiki/10-Request-Parameters#filters)
  - [Multiple Ids](https://github.com/henrikfroehling/TraktApiSharp/wiki/10-Request-Parameters#multiple-ids)
-- [Services](https://github.com/henrikfroehling/TraktApiSharp/wiki/11-Services)
+- **[Services](https://github.com/henrikfroehling/TraktApiSharp/wiki/11-Services)**
  - [Serialization Service](https://github.com/henrikfroehling/TraktApiSharp/wiki/11-Services#serialization-service)
  - [Language Service](https://github.com/henrikfroehling/TraktApiSharp/wiki/11-Services#language-service)
