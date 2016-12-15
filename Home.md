@@ -1,8 +1,3 @@
-#### Library API Documentation
-[Latest Version](https://traktapisharp.net/apidoc/v0.8.0) | [All Versions](https://traktapisharp.net/apidoc)
-
----
-
 #### Usage Guide
 
 - **[Installation](https://github.com/henrikfroehling/TraktApiSharp/wiki/01-Installation)**
