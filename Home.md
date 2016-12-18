@@ -1,3 +1,6 @@
+#### Library API Documentation
+[Latest Version](https://henrikfroehling.github.io/TraktApiSharp/apidoc/v0.8.0/) | [All Versions](https://henrikfroehling.github.io/TraktApiSharp/apidoc/)
+
 #### Usage Guide
 
 - **[Installation](https://github.com/henrikfroehling/TraktApiSharp/wiki/01-Installation)**
