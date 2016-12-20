@@ -17,7 +17,7 @@ catch (TraktException ex)
 }
 ```
 
-Other exceptions, you need to be aware of, are **`ArgumentNullException`**, **`ArgumentException`** and occasionally **`ArgumentOutOfRangeException`**. As the names suggest, they are only thrown, if you pass invalid parameters to the library methods.
+Other exceptions, you need to be aware of, are **`ArgumentNullException`**, **`ArgumentException`** and occasionally **`ArgumentOutOfRangeException`**. As the names suggest, they are only thrown, if you pass invalid arguments to the library methods.
 
 **_Note: TraktApiSharp checks all input parameters before any actual Trakt API request is made._**
 
