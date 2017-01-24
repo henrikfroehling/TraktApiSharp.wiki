@@ -1,5 +1,5 @@
 #### Library API Documentation
-[Latest Version](https://henrikfroehling.github.io/TraktApiSharp/apidoc/v0.8.0/) | [All Versions](https://henrikfroehling.github.io/TraktApiSharp/apidoc/)
+[Latest Version](https://henrikfroehling.github.io/TraktApiSharp/apidoc/v0.9.0/) | [All Versions](https://henrikfroehling.github.io/TraktApiSharp/apidoc/)
 
 #### Usage Guide
 
