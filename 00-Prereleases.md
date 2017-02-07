@@ -35,7 +35,7 @@ Following headers are available in `TraktResponse<TContentType>` and `TraktListR
 - `int? Limit`
 - `bool? IsPrivateUser`
 
-Following headers are available in `TraktPagedResonse<TContentType>` additionally:
+Following headers are available in `TraktPagedResponse<TContentType>` additionally:
 - `int? PageCount`
 - `int? ItemCount`
 
