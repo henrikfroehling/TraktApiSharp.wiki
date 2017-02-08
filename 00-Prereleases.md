@@ -15,7 +15,7 @@
 - `bool HasValue`, indication whether a response contains a value (single object or list of objects)
 - `TContentType Value`, the actual response value (single object for `TraktResponse` and `IEnumerable<TContentType>` for `TraktListResponse`)
 
-### There is also a new configuration:
+### There is also a new configuration option:
 - `bool TraktConfiguration.ThrowResponseExceptions`, enabled by default.
  - Set this property to false, if requests shouldn't throw exceptions.
  - If disabled, exceptions will be caught and assigned to the `Exception` property in the response and the response's `IsSuccess` will be set to false
