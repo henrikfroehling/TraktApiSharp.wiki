@@ -9,7 +9,7 @@
 
 ### Each response type has the following properties:
 - `bool IsSuccess`, indicating whether a request was successful
-- `Exception Exception`, containing the exception which was thrown on failure (only assign, if `TraktConfiguration.ThrowResponseExceptions` is set to false
+- `Exception Exception`, containing the exception which was thrown on failure (only assigned, if `TraktConfiguration.ThrowResponseExceptions` is set to false
 
 `TraktResponse<TContentType>`, `TraktListResponse<TContentType>` and `TraktPagedResponse<TContentType>` also have the following properties:
 - `bool HasValue`, indication whether a response contains a value (single object or list of objects)
