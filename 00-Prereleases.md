@@ -13,7 +13,7 @@
 
 `TraktResponse<TContentType>`, `TraktListResponse<TContentType>` and `TraktPagedResponse<TContentType>` also have the following properties:
 - `bool HasValue`, indication whether a response contains a value (single object or list of objects)
-- `TContentType Value`, the actual response value (single object for `TraktResponse` and `IEnumerable<TContentType>` for `TraktListResponse`)
+- `TContentType Value`, the actual response value (single object for `TraktResponse` and `IEnumerable<TContentType>` for `TraktListResponse` and `TraktPagedResponse`)
 
 ### There is also a new configuration option:
 - `bool TraktConfiguration.ThrowResponseExceptions`, enabled by default.
