@@ -43,6 +43,14 @@ Access this module via **`TraktClient.Checkins`**.
 
 ***
 
+### Certifications
+
+This module contains all methods, that are described in the [Trakt API Certifications section](http://docs.trakt.apiary.io/#reference/certifications).
+
+Access this module via **`TraktClient.Certifications`**.
+
+***
+
 ### Comments
 
 This module contains all methods, that are described in the [Trakt API Comments section](http://docs.trakt.apiary.io/#reference/comments).
@@ -64,6 +72,14 @@ Access this module via **`TraktClient.Genres`**.
 This module contains all methods, that are described in the [Trakt API Movies section](http://docs.trakt.apiary.io/#reference/movies).
 
 Access this module via **`TraktClient.Movies`**.
+
+***
+
+### Networks
+
+This module contains all methods, that are described in the [Trakt API Networks section](http://docs.trakt.apiary.io/#reference/networks).
+
+Access this module via **`TraktClient.Networks`**.
 
 ***
 
