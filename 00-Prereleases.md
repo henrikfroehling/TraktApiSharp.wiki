@@ -1,4 +1,4 @@
-## v1.0.0-alpha1
+## v1.0.0-alpha2
 
 ### Version 1.0.0 introduces a new response system with four different response types.
 
@@ -60,8 +60,7 @@ try
         // TraktPagedResponse and TraktListResponse implement IEnumerable<TContentType>
         foreach (var trendingShow in trendingShowsResponse)
         {
-            var show = trendingShow.Show;
-            Console.WriteLine($"Show: {show.Title} / Watchers: {trendingShow.Watchers}");
+            Console.WriteLine($"Show: {trendingShow.Title} / Watchers: {trendingShow.Watchers}");
         }
 
         List<TraktTrendingShow> trendingShows = trendingShowsResponse; // implicit conversion
@@ -84,8 +83,7 @@ if (trendingShowsResponse) // IsSuccess == true && HasValue == true
     // TraktPagedResponse and TraktListResponse implement IEnumerable<TContentType>
     foreach (var trendingShow in trendingShowsResponse)
     {
-        var show = trendingShow.Show;
-        Console.WriteLine($"Show: {show.Title} / Watchers: {trendingShow.Watchers}");
+        Console.WriteLine($"Show: {trendingShow.Title} / Watchers: {trendingShow.Watchers}");
     }
 
     List<TraktTrendingShow> trendingShows = trendingShowsResponse; // implicit conversion
