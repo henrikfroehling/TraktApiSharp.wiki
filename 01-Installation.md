@@ -19,6 +19,6 @@ If you want to link a **`TraktApiSharp.dll`** directly, you'll find the DLL in t
 
 ### Build from Source
 
-The library can only be built inside of Visual Studio. You need at least Visual Studio 2015 with C# 6 support. The ZIP Archive of any specific version contains the source code of the library or you clone the [repository](https://github.com/henrikfroehling/TraktApiSharp).
+The library can only be built inside of Visual Studio. You need at least Visual Studio 2017 with C# 7 support. The ZIP Archive of any specific version contains the source code of the library or you clone the [repository](https://github.com/henrikfroehling/TraktApiSharp).
 
 To actually build the library, open the **`TraktApiSharp.sln`** in Visual Studio and build the project **`TraktApiSharp`** in the directory **`Source\Lib`**. After the build was successful, you can find the library DLL in the directory **`Build\Lib\[Debug|Release]`**.
